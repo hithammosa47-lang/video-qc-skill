@@ -1,6 +1,6 @@
 # Video QC & Defect Repair Skill
 
-**Author: Haitham Hashim Abdulrhamn (هيثم هاشم عبد الرحمن)**
+**Author: Haitham Hashim Abdulrhman (هيثم هاشم عبد الرحمن)**
 
 ## Purpose
 Catch every visible and audible defect in an AI-generated video before publishing, grade it honestly, and repair it by the cheapest method that actually works — cut, patch, cover, or regenerate — instead of shipping flaws or re-rendering whole scenes.
